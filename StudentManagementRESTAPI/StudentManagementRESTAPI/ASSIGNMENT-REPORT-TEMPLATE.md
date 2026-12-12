@@ -2,9 +2,13 @@
 ## Student Management REST API Using Spring Boot
 
 **Submitted by:** Monira Akter Mahin
+
 **Student ID:** IT24017
+
 **Department:** Information and Communication Technology
-**Course Title:** Software Engineering and Project Management  
+
+**Course Title:** Software Engineering and Project Management
+
 **Submission Date:** 10 December 2026
 
 ## 1. Introduction
