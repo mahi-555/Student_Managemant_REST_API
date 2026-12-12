@@ -176,7 +176,7 @@ Through this project, I learned how to:
 ICT Undergraduate  
 Mawlana Bhashani Science and Technology University (MBSTU)
 
-GitHub: [mahi-555](https://github.com/mahi-555)
+GitHub: https://github.com/mahi-555/Student_Managemant_REST_API/tree/main
 
 ---
 
