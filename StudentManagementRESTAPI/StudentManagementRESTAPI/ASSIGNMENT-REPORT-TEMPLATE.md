@@ -1,11 +1,11 @@
 # Assignment Report
 ## Student Management REST API Using Spring Boot
 
-**Submitted by:** [Your Name]  
-**Student ID:** [Your Student ID]  
-**Department:** [Your Department]  
-**Course Title:** [Course Title]  
-**Submission Date:** 12 December 2026
+**Submitted by:** Monira Akter Mahin
+**Student ID:** IT24017
+**Department:** Information and Communication Technology
+**Course Title:** Software Engineering and Project Management  
+**Submission Date:** 10 December 2026
 
 ## 1. Introduction
 
@@ -40,23 +40,24 @@ Insert your own screenshots below. Start the application and execute each reques
 
 ### 4.1 Add Student (POST)
 
-[Insert POST screenshot here]
+<img width="897" height="806" alt="POST" src="https://github.com/user-attachments/assets/d8b7fb00-7c33-4aac-b187-bb680c8ac605" />
 
 ### 4.2 View All Students (GET)
 
-[Insert GET all screenshot here]
+<img width="953" height="795" alt="GET" src="https://github.com/user-attachments/assets/64b439a1-3506-4fc0-aadb-2d91f1f77aee" />
 
 ### 4.3 View Student by ID (GET)
 
-[Insert GET by ID screenshot here]
+<img width="906" height="755" alt="GET1" src="https://github.com/user-attachments/assets/60910392-c856-4065-a7d0-1b1bc88d69f6" />
 
 ### 4.4 Update Student (PUT)
 
-[Insert PUT screenshot here]
+<img width="907" height="753" alt="PUT" src="https://github.com/user-attachments/assets/2ffd78e1-e783-4149-addb-ebf1157d85e7" />
 
 ### 4.5 Delete Student (DELETE)
 
-[Insert DELETE screenshot here]
+<img width="916" height="685" alt="png" src="https://github.com/user-attachments/assets/e868f0b7-0aab-4939-bf2d-e7483913b923" />
+
 
 ## 5. Conclusion
 
